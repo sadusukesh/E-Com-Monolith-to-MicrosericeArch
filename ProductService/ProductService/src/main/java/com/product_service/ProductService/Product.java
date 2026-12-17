@@ -19,4 +19,5 @@ public class Product {
     private  String description;
     private BigDecimal price;
     private Integer stockQuantity;
+    //test
 }
